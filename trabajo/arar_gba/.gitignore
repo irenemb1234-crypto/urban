@@ -1,0 +1,3 @@
+# Combined ODbL + CC BY-NC data: rebuild with extract_gba_buildings.py, do not commit
+*.gpkg
+*.gpkg-*

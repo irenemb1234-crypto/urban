@@ -1,0 +1,52 @@
+{
+  "bbox_epsg4326": [
+    40.9,
+    30.85,
+    41.2,
+    31.1
+  ],
+  "tile": "africa/e040_n35_e045_n30",
+  "run_date": "2026-12-08",
+  "bbox_epsg3857": [
+    4552967.173,
+    3613284.072,
+    4586363.021,
+    3645742.868
+  ],
+  "ODbLPolygon_tile_features": 4220694,
+  "ODbLPolygon_declared_crs": "EPSG:3857",
+  "ODbLPolygon_in_bbox": 35985,
+  "Polygon_tile_features": 61103,
+  "Polygon_declared_crs": "EPSG:3857",
+  "Polygon_in_bbox": 0,
+  "polygons_in_bbox": 35985,
+  "dropped_empty_geometry": 0,
+  "repaired_invalid_geometry": 0,
+  "dropped_after_repair_empty": 0,
+  "dropped_duplicate_key": 0,
+  "dropped_duplicate_geometry": 0,
+  "lod1_json_records_in_tile": 4281797,
+  "with_height": 35985,
+  "without_height": 0,
+  "area_crs": "EPSG:32637",
+  "clusters": {
+    "buffer_m": 100.0,
+    "n_clusters": 1139,
+    "largest": [
+      21699,
+      1806,
+      1048,
+      769,
+      534
+    ]
+  },
+  "repaired_after_reprojection": 1,
+  "written": 35985,
+  "source_counts": {
+    "ms": 35352,
+    "osm": 633
+  },
+  "licence_counts": {
+    "ODbL-1.0": 35985
+  }
+}
